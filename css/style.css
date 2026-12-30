@@ -108,3 +108,5 @@ textarea{resize:vertical}input:focus,textarea:focus,select:focus{border-color:va
 .chkl{display:flex;align-items:center;gap:10px;font-weight:600;margin:6px 0 12px}.chkl input{width:22px;height:22px}
 /* resumo: 2 colunas, o terceiro card ocupa a linha inteira */
 .cards{grid-template-columns:1fr 1fr!important}.cards .num:nth-child(3){grid-column:1/-1}.cards .num b{font-size:20px!important;white-space:normal;overflow-wrap:anywhere}
+
+input[type=file][hidden]{display:none}
